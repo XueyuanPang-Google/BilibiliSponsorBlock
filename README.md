@@ -131,7 +131,9 @@ npm run build:safari:macos
 
 # 服务端及数据
 
-为了方便大家二次开发，所有片段的数据现在开放下载：https://download.bsbsb.top/database.zip
+为了方便大家二次开发，所有片段的数据现在开放下载：https://bsbsb-archive.pages.dev/ （原文件按 24 MiB 分片归档，合并命令与完整包 SHA-256 校验值都在页面上）
+
+原地址 `https://download.bsbsb.top/database.zip` 已下线，保留备查；网页存档见 [web.archive.org 快照](https://web.archive.org/web/20261122012544/https://download.bsbsb.top/database.zip)。
 
 # API
 
