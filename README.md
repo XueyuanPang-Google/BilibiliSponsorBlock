@@ -9,11 +9,11 @@
 
 <div align="center">
 
-[![Star History Rank](https://api.star-history.com/badge?repo=hanydd/BilibiliSponsorBlock&type=rank)](https://www.star-history.com/hanydd/bilibilisponsorblock) [![GitHub Trending Repository of the Day](https://api.star-history.com/badge?repo=hanydd/BilibiliSponsorBlock&type=trending)](https://www.star-history.com/hanydd/bilibilisponsorblock)
+[![Star History Rank](https://api.star-history.com/badge?repo=XueyuanPang-Google/BilibiliSponsorBlock&type=rank)](https://www.star-history.com/XueyuanPang-Google/bilibilisponsorblock) [![GitHub Trending Repository of the Day](https://api.star-history.com/badge?repo=XueyuanPang-Google/BilibiliSponsorBlock&type=trending)](https://www.star-history.com/XueyuanPang-Google/bilibilisponsorblock)
 
 
-[![LICENSE](https://img.shields.io/github/license/hanydd/BilibiliSponsorBlock)](LICENSE)
-[![CI Status](https://img.shields.io/github/actions/workflow/status/hanydd/BilibiliSponsorBlock/ci.yml)](https://github.com/hanydd/BilibiliSponsorBlock/actions/workflows/ci.yml)
+[![LICENSE](https://img.shields.io/github/license/XueyuanPang-Google/BilibiliSponsorBlock)](LICENSE)
+[![CI Status](https://img.shields.io/github/actions/workflow/status/XueyuanPang-Google/BilibiliSponsorBlock/ci.yml)](https://github.com/XueyuanPang-Google/BilibiliSponsorBlock/actions/workflows/ci.yml)
 [![用户数量](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.bsbsb.top%2Fapi%2FgetTotalStats&query=activeUsers&suffix=人&label=用户&color=green&cacheSeconds=3600)](https://www.bsbsb.top/stats/)
 [![片段数量](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.bsbsb.top%2Fapi%2FgetTotalStats&query=totalSubmissions&label=共提交了&suffix=个片段&color=red&cacheSeconds=3600)](https://www.bsbsb.top/stats/)
 [![节省时间](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.bsbsb.top%2Fapi%2FgetTotalStats&query=minutesSaved&suffix=%E5%88%86%E9%92%9F&label=%E5%85%B1%E8%8A%82%E7%9C%81&color=orange&cacheSeconds=3600)](https://www.bsbsb.top/stats/)
@@ -43,9 +43,9 @@
 
 - 目前上架了 [Chrome 应用商店](https://chromewebstore.google.com/detail/eaoelafamejbnggahofapllmfhlhajdd)、[Edge 应用商店](https://microsoftedge.microsoft.com/addons/detail/khkeolgobhdoloioehjgfpobjnmagfha)和[火狐应用商店](https://addons.mozilla.org/en-US/firefox/addon/bilisponsorblock/)。如果你知道更多流行的浏览器插件商店，欢迎留言~
 
-- 如果你无法打开上面的商店，可以尝试从 [GitHub Release](https://github.com/hanydd/BilibiliSponsorBlock/releases/latest) 页面获取未打包的插件。
+- 如果你无法打开上面的商店，可以尝试从 [GitHub Release](https://github.com/XueyuanPang-Google/BilibiliSponsorBlock/releases/latest) 页面获取未打包的插件。
 
-    1. 根据您浏览器的类型下载适合的版本，Chrome、Edge、360 和基于 Chromium 的国产浏览器下载 `ChromiumExtension.zip`；火狐浏览器下载`FirefoxExtension.zip`。并解压缩。
+    1. 根据您浏览器的类型下载适合的版本，Chrome、Edge、360 和基于 Chromium 的国产浏览器下载 `ChromeExtension.zip`；火狐浏览器下载 `FirefoxExtension.zip`。并解压缩。
 
     1. 打开浏览器的插件管理页面，启用“开发者模式”，点击`加载已解压的扩展程序`，选择刚刚下载解压的插件文件夹，就可以完成安装。
 
@@ -57,8 +57,8 @@
 解压后可获得包含扩展的 macOS 应用。原有 `SafariExtension.zip` 仍保留，它仅包含网页扩展资源，不是 macOS 应用。
 下面的签名限制和启用步骤同时适用于 Release 和 Actions 中的测试应用。
 
-仓库的 **Actions → Safari macOS** 工作流会在 push、PR 时构建，也支持手动运行。
-运行成功后，登录 GitHub，在该次运行的 Artifacts 中下载 `Safari-macOS-universal`，
+仓库的 **Safari macOS** 工作流是只读复用工作流（`workflow_call`），仅在发布 Release 时被 Release 工作流调用，不会在 push、PR 时自动运行，也不能手动触发。
+发布成功后，登录 GitHub，在该次 Release 工作流运行的 Artifacts 中下载 `Safari-macOS-universal`，
 解压其中的 `Safari-macOS-universal.zip` 即可得到包含扩展的 `.app`，同时支持 Intel 和 Apple Silicon。
 
 这是采用 ad-hoc 签名、未经 Apple 公证的开发测试包，不是 App Store 安装包。
