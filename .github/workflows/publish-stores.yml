@@ -9,7 +9,7 @@ on:
         description: Publish to Chrome Web Store
         required: true
         type: boolean
-        default: true
+        default: false
       firefox:
         description: Publish to Firefox Add-ons
         required: true
@@ -202,7 +202,7 @@ jobs:
       - name: Check Firefox credentials
         shell: bash
         env:
-          WEPUB_FIREFOX_ADDON_ID: ${{ vars.FIREFOX_ADDON_ID || '{f10c197e-c2a4-43b6-a982-7e186f7c63d9}' }}
+          WEPUB_FIREFOX_ADDON_ID: ${{ vars.FIREFOX_ADDON_ID || '{9260df38-5129-4dd7-bc1a-a00a04c7f764}' }}
           WEPUB_FIREFOX_API_KEY: ${{ secrets.FIREFOX_API_KEY }}
           WEPUB_FIREFOX_API_SECRET: ${{ secrets.FIREFOX_API_SECRET }}
         run: |
@@ -220,7 +220,7 @@ jobs:
 
       - name: Publish to Firefox Add-ons
         env:
-          WEPUB_FIREFOX_ADDON_ID: ${{ vars.FIREFOX_ADDON_ID || '{f10c197e-c2a4-43b6-a982-7e186f7c63d9}' }}
+          WEPUB_FIREFOX_ADDON_ID: ${{ vars.FIREFOX_ADDON_ID || '{9260df38-5129-4dd7-bc1a-a00a04c7f764}' }}
           WEPUB_FIREFOX_API_KEY: ${{ secrets.FIREFOX_API_KEY }}
           WEPUB_FIREFOX_API_SECRET: ${{ secrets.FIREFOX_API_SECRET }}
         run: |

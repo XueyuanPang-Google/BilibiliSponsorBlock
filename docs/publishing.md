@@ -10,7 +10,7 @@
 | --- | --- |
 | `CHROME_PUBLISHER_ID` | Chrome Web Store 的 Publisher ID |
 | `CHROME_ITEM_ID` | Chrome 扩展 ID；未配置时使用当前扩展的 `eaoelafamejbnggahofapllmfhlhajdd` |
-| `FIREFOX_ADDON_ID` | AMO Add-on ID；未配置时使用当前扩展的 `{f10c197e-c2a4-43b6-a982-7e186f7c63d9}` |
+| `FIREFOX_ADDON_ID` | AMO Add-on ID；未配置时使用当前扩展的 `{9260df38-5129-4dd7-bc1a-a00a04c7f764}` |
 | `EDGE_PRODUCT_ID` | Partner Center 中的 Edge Product ID |
 
 把凭据保存为 environment secrets：
