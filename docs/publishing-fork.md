@@ -8,8 +8,19 @@ Chrome 暂不启用（需 $5 一次性注册费），工作流里默认已关闭
 
 - `browser-stores` 环境已创建。
 - `FIREFOX_ADDON_ID` 环境变量已设为 `{9260df38-5129-4dd7-bc1a-a00a04c7f764}`。
+- `EDGE_PRODUCT_ID` 环境变量已设为 `88d4cf35-58fb-475f-839a-b370785aa3cb`。
 - Firefox 清单已改用该新 ID（`manifest/firefox-manifest-extra.json`）。**必须换 ID**：AMO 中 addon ID 全局唯一，沿用上游 ID 会因「已被占用」拒绝提交。
 - `publish-stores.yml` 的 Chrome 开关默认值改为 `false`，避免默认运行时报凭据缺失。
+
+## 当前条目
+
+| 商店 | 标识 |
+| --- | --- |
+| Firefox (AMO) | addon ID `{9260df38-5129-4dd7-bc1a-a00a04c7f764}` |
+| Edge | Product ID `88d4cf35-58fb-475f-839a-b370785aa3cb`、Store ID `0RDCKF0P5BMP`、CRX ID `iadflbjfggbkdcacbcfphcgkamjaceip` |
+| Chrome | 未发布 |
+
+首版 0.17.2 于 2026-12-06 提交两个商店，Edge 状态为 In review（7 个工作日内答复），AMO 等待人工审核。
 
 ## 一、Firefox（AMO）
 
